@@ -1,0 +1,51 @@
+course_id,title,instructor_id,duration_weeks,price
+1,Mastering Penetration Testing,1,4,149.99
+2,Mastering Kubernetes,29,4,99.99
+3,Intro to PostgreSQL,13,8,99.99
+4,Intro to Cyber Law,9,4,49.99
+5,Advanced Python,21,6,49.99
+6,Advanced Linux,12,6,199.99
+7,Advanced Prompt Engineering,19,4,99.99
+8,Advanced Pandas,2,10,79.99
+9,Advanced Firebase,4,12,79.99
+10,Crash Course on NumPy,20,10,79.99
+11,Mastering NLP,5,12,199.99
+12,Mastering C++,15,4,149.99
+13,Intro to Blockchain,6,4,79.99
+14,Advanced TypeScript,11,6,79.99
+15,Mastering ML,25,4,99.99
+16,Crash Course on Java,7,8,199.99
+17,Intro to Data Structures,29,8,99.99
+18,Mastering LangChain,19,8,49.99
+19,Mastering Oracle DB,27,4,49.99
+20,Mastering Google Cloud,9,12,49.99
+21,Mastering Big Data,21,6,99.99
+22,Crash Course on React,30,8,49.99
+23,Intro to DevOps,14,4,199.99
+24,Crash Course on Power BI,28,4,79.99
+25,Mastering Azure,14,12,149.99
+26,Crash Course on LLMs,6,10,199.99
+27,Crash Course on Scrum,22,12,79.99
+28,Intro to Next.js,2,12,79.99
+29,Crash Course on Prompt Writing,19,8,49.99
+30,Mastering System Design,2,8,199.99
+31,Mastering Ethical Hacking,20,10,99.99
+32,Intro to IoT,10,10,79.99
+33,Crash Course on Docker,8,12,149.99
+34,Intro to Django,5,4,79.99
+35,Intro to Flask,1,4,99.99
+36,Crash Course on CI/CD,30,12,79.99
+37,Intro to Agile,24,6,99.99
+38,Intro to Network Security,18,12,149.99
+39,Mastering AWS,15,8,79.99
+40,Crash Course on Node.js,25,6,199.99
+41,Crash Course on JavaScript,1,8,99.99
+42,Advanced Excel,11,6,149.99
+43,Mastering Tableau,16,12,99.99
+44,Advanced Jenkins,20,10,79.99
+45,Intro to Git,11,4,199.99
+46,Mastering Spring Boot,25,6,49.99
+47,Crash Course on GitHub,27,12,79.99
+48,Intro to SQL,1,6,79.99
+49,Mastering MongoDB,18,10,149.99
+50,Advanced TensorFlow,9,10,199.99
